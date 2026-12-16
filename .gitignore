@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+lightrag_storage_ollama/
+storage/*
+!storage/README.md
+data/documents/*
+!data/documents/PUT_DOCUMENTS_HERE.txt

@@ -1,0 +1,10 @@
+lightrag-hku
+ollama
+python-dotenv
+fastapi
+uvicorn[standard]
+streamlit
+pypdf
+python-docx
+neo4j
+chromadb
